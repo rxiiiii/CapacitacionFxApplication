@@ -12,6 +12,8 @@
 
 
 <?import javafx.scene.control.TextField?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="593.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.capacitacion.controller.MainController">
    <children>
       <Label layoutX="26.0" layoutY="14.0" text="Capacitacion: Registro De cursos">
@@ -20,7 +22,14 @@
          </font>
       </Label>
       <Label layoutX="26.0" layoutY="52.0" text="Tipo" />
-      <ComboBox fx:id="cbTipos" layoutX="59.0" layoutY="48.0" prefWidth="150.0" promptText="Seleccione un tipo" />
+      <ComboBox fx:id="cbTipos" layoutX="59.0" layoutY="48.0" prefWidth="150.0" promptText="Seleccione un tipo" >
+         <items>
+            <FXCollections fx:factory="observableArrayList">
+               <String fx:value = "Curso Certificado"/>
+               <String fx:value= "Curso Libre"/>
+            </FXCollections>
+         </items>
+      </ComboBox>
       <Label layoutX="277.0" layoutY="115.0" text="Codigo" />
       <TextField fx:id="txtCodigo" layoutX="372.0" layoutY="111.0" />
       <Label layoutX="277.0" layoutY="86.0" text="Cupo Maximo" />

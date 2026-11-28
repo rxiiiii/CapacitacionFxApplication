@@ -39,7 +39,7 @@ public class CapacitacionJsonDao implements CapacitacionDao {
             if(leido == null){
                 return new ArrayList<>();
             }
-            return Arrays.asList(leido);
+            return new ArrayList<>(Arrays.asList(leido));
         }catch (IOException | JsonParseException e){
             throw new PersistenciaException("no se pudo leer el archivo : curso_certificado.json ",e);
         }
@@ -61,7 +61,7 @@ public class CapacitacionJsonDao implements CapacitacionDao {
             if(leido == null){
                 return new ArrayList<>();
             }
-            return Arrays.asList(leido);
+            return new ArrayList<>(Arrays.asList(leido));
         }catch (IOException  | JsonParseException e){
             throw new PersistenciaException("No se pudo leer el archivo : curso_certificado.json", e);
         }

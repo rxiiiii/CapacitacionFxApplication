@@ -74,4 +74,6 @@ public abstract class Curso {
     public String toString() {
         return "Código: " + codigo + " | Duración: " + duracionHoras + " horas";
     }
+
+
 }
