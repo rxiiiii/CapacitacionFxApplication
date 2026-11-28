@@ -2,6 +2,9 @@ package cl.duoc.capacitacion.dao;
 
 import cl.duoc.capacitacion.model.CursoCertificado;
 import cl.duoc.capacitacion.model.CursoLibre;
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import com.google.gson.JsonParseException;
 
 import java.io.IOException;
 import java.io.Reader;
@@ -15,7 +18,7 @@ import java.util.Collection;
 import java.util.List;
 
 public class CapacitacionJsonDao implements CapacitacionDao {
-    private final Gson gson = new GsonBuilder().setprettPrinting().create();
+    private final Gson gson = new GsonBuilder().setPrettyPrinting().create();
 
     private void escribir(String nombreArchivo, List<?> datos){
         try(Writer escritor = Files.newBufferedWriter(Path.of(nombreArchivo), StandardCharsets.UTF_8)){
